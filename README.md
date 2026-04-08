@@ -1,2 +1,2 @@
 # siddartha
-goa clube
+goa club
